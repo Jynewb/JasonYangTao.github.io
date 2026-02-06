@@ -1,0 +1,31 @@
+# 部署说明
+
+要将您的飞书配置手册部署到GitHub Pages，请按照以下步骤操作：
+
+## 1. 创建GitHub仓库
+1. 登录GitHub (https://github.com)
+2. 点击"New repository"
+3. 仓库名设为 "username.github.io" (将username替换为您的GitHub用户名)
+4. 设置为Public
+5. 不要勾选"Initialize this repository with a README"
+6. 点击"Create repository"
+
+## 2. 上传文件
+1. 在仓库页面点击"Upload files"
+2. 将 ~/feishu-guide-pages/ 目录下的 index.html 文件拖拽到上传区域
+3. 点击"Commit changes"
+
+## 3. 启用GitHub Pages
+1. 在仓库页面点击"Settings"选项卡
+2. 向下滚动到"Pages"部分
+3. 在"Source"下拉菜单中选择"Deploy from a branch"
+4. 选择"main"分支
+5. 点击"Save"
+6. 等待几分钟，直到页面显示"Your site is published at https://username.github.io"
+
+## 4. 访问您的网站
+完成后，任何人都可以通过 https://username.github.io 访问您的飞书配置手册
+
+注意：第一次部署可能需要5-10分钟才能生效。
+
+您也可以将此链接分享给他人，他们就能直接访问您的飞书配置手册了。
